@@ -1,4 +1,4 @@
-fetch('prices.json'+Date.now())
+fetch('prices.json?v='+Date.now())
   .then(function (response) {
     return response.json();
   })
