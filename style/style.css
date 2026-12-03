@@ -254,6 +254,11 @@ body {
   padding-top: 12px;
 }
 
+.branches-info p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
 @media (max-width: 900px) {
   .dishes-grid {
     grid-template-columns: repeat(2, minmax(160px, 1fr));
