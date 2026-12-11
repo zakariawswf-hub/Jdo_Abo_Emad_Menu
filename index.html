@@ -11,162 +11,297 @@
     <div class="logo-arch">
       <img src="imgs/logo.png" alt="شعار جدو أبو عماد">
     </div>
-    <p class="slogan">لقمة أطيب من بيت جدك</p>
+    <p class="slogan">دلال بيشبه بيت جدك</p>
   </header>
+
+  <nav class="sticky-nav" aria-label="أقسام المنيو">
+    <div class="nav-scroll-container">
+      <a href="#grills" class="nav-pill active">
+        <img src="imgs/img-014.png" alt="مشاوي وبروستد" class="nav-thumb">
+        <span>مشاوي وبروستد</span>
+      </a>
+      <a href="#shawarma" class="nav-pill">
+        <img src="imgs/img-020.png" alt="شاورما" class="nav-thumb">
+        <span>شاورما</span>
+      </a>
+      <a href="#seafood" class="nav-pill">
+        <img src="imgs/img-006.png" alt="مأكولات بحرية" class="nav-thumb">
+        <span>مأكولات بحرية</span>
+      </a>
+      <a href="#sides" class="nav-pill">
+        <img src="imgs/img-028.png" alt="الإضافات" class="nav-thumb">
+        <span>الاضافات</span>
+      </a>
+      <a href="#drinks" class="nav-pill">
+        <img src="imgs/photo_8_2026-12-09_00-10-51.jpg" alt="المشروبات" class="nav-thumb">
+        <span>المشروبات</span>
+      </a>
+    </div>
+  </nav>
+
   <main class="container">
-    <section class="category-block">
-      <h2 class="category-title">مشاوي وبروستد وسمك</h2>
+    <section id="grills" class="category-block">
+      <h2 class="category-title">مشاوي وبروستد</h2>
       <div class="dishes-grid">
-        <article class="dish-card">
-          <div class="dish-img-box">
+        <article class="dish-card" onclick="openModal('فروج مشوي','تتضمن الوجبة :\n -فروج كامل(1700غ)\n-ارز حجم عائلي \n-بطاطا مقلية \n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل) ','1750ل.س','imgs/img-014.png')">
+<div class="dish-img-box">
             <img src="imgs/img-014.png" alt="فروج مشوي" class="crop-fix">
           </div>
           <div class="dish-body">
             <h3>فروج مشوي</h3>
-            <span class="price-tag" data-price="frouj_mashwi">1750 (1700 غ)</span>
           </div>
+          <span class="price-tag" data-price="frouj_mashwi">1750 (1700 غ)</span>
         </article>
-        <article class="dish-card">
+
+        <article class="dish-card" onclick="openModal('وجبة مشوي كاملة','تتضمن الوجبة :\n -نصف فروج مشوي\n-ارز مغلف\n-بطاطا مقلية \n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل) ','900ل.س','imgs/img-014.png')">
           <div class="dish-img-box">
-            <img src="imgs/img-014.png" alt="وجبة مشوي كاملة" class="crop-fix">
+            <img src="imgs/photo_3_2026-12-10_23-48-52.jpg" alt="وجبة مشوي كاملة" class="crop-fiz">
           </div>
           <div class="dish-body">
             <h3>وجبة مشوي كاملة</h3>
-            <span class="price-tag" data-price="wajba_mashwi">900</span>
           </div>
+          <span class="price-tag" data-price="wajba_mashwi">900</span>
         </article>
-        <article class="dish-card">
+
+        <article class="dish-card" onclick="openModal('فروج بروستد','تتضمن الوجبة :\n -فروج كامل(1500غ)\n-بطاطا مقلية \n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل)\n ','1750ل.س','imgs/img-010.png')">
           <div class="dish-img-box">
-            <img src="imgs/img-010.png" alt="فروج بروستد" class="crop-fix">
+            <img src="imgs/photo_1_2026-12-10_23-48-52.jpg" alt="فروج بروستد" class="crop-fiz">
           </div>
           <div class="dish-body">
             <h3>فروج بروستد</h3>
-            <span class="price-tag" data-price="frouj_broasted">1750 (1500 غ)</span>
           </div>
+          <span class="price-tag" data-price="frouj_broasted">1750 (1500 غ)</span>
         </article>
-        <article class="dish-card">
+
+        <article class="dish-card" onclick="openModal('وجبة بروستد كاملة','تتضمن الوجبة :\n -نصف فروج\n-بطاطا مقلية \n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل)\n ','900ل.س','imgs/img-010.png')">
           <div class="dish-img-box">
             <img src="imgs/img-010.png" alt="وجبة بروستد كاملة" class="crop-fix">
           </div>
           <div class="dish-body">
             <h3>وجبة بروستد كاملة</h3>
-            <span class="price-tag" data-price="wajba_broasted">900</span>
           </div>
+          <span class="price-tag" data-price="wajba_broasted">900</span>
         </article>
-        <article class="dish-card">
+
+        <article class="dish-card" onclick="openModal('وجبة كريسبي','تتضمن الوجبة :\n -قطع كريسبي مقرمشة(450غ) \n-بطاطا مقلية \n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل)','900ل.س','imgs/img-002.png')">
           <div class="dish-img-box">
             <img src="imgs/img-002.png" alt="وجبة كريسبي" class="crop-fix">
           </div>
           <div class="dish-body">
             <h3>وجبة كريسبي</h3>
-            <span class="price-tag" data-price="crispy">900 (450 غ)</span>
           </div>
-        </article>
-        <article class="dish-card">
-          <div class="dish-img-box">
-            <img src="imgs/img-008.png" alt="وجبة سمك فيليه" class="crop-fix">
-          </div>
-          <div class="dish-body">
-            <h3>وجبة سمك فيليه</h3>
-            <span class="price-tag" data-price="fish_fillet">900 (450 غ)</span>
-          </div>
-        </article>
-        <article class="dish-card">
-          <div class="dish-img-box">
-            <img src="imgs/img-006.png" alt="وجبة قريدس" class="crop-fix">
-          </div>
-          <div class="dish-body">
-            <h3>وجبة قريدس</h3>
-            <span class="price-tag" data-price="shrimp">1200 (450 غ)</span>
-          </div>
+          <span class="price-tag" data-price="crispy">900 (450 غ)</span>
         </article>
       </div>
     </section>
-    <section class="category-block">
+
+    <section id="shawarma" class="category-block">
       <h2 class="category-title">شاورما</h2>
       <div class="dishes-grid">
-        <article class="dish-card">
+        <article class="dish-card" onclick="openModal('وجبة شاورما فرط','تتضمن الوجبة:\n -شاورما فروج فرط(250غ)\n-طبقة خبز مشروح\n-بطاطا مقلية \n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل)','600ل.س','imgs/img-020.png')">
           <div class="dish-img-box">
             <img src="imgs/img-020.png" alt="شاورما فرط" class="crop-fix">
           </div>
           <div class="dish-body">
             <h3>شاورما فرط</h3>
-            <span class="price-tag" data-price="shawarma_fart">600 (250 غ)</span>
           </div>
+          <span class="price-tag" data-price="shawarma_fart">600 (250 غ)</span>
         </article>
-        <article class="dish-card">
+
+        <article class="dish-card" onclick="openModal('شاورما عربي','تتضمن الوجبة:\n-شاورما عربي مقطعة(6قطع)\n-بطاطا مقلية \n-خبز محمرة\n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل)','500','imgs/img-022.png')">
           <div class="dish-img-box">
             <img src="imgs/img-022.png" alt="شاورما عربي" class="crop-fix">
           </div>
           <div class="dish-body">
             <h3>شاورما عربي</h3>
-            <span class="price-tag" data-price="shawarma_arabi">500</span>
           </div>
+          <span class="price-tag" data-price="shawarma_arabi">500</span>
         </article>
-        <article class="dish-card">
+
+        <article class="dish-card" onclick="openModal('شاورما برغر','تتضمن الوجبة:\n-برغر محشي بشاورما الدجاج(4قطع)\n-بطاطا مقلية \n-خبز محمرة\n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل)','X','imgs/img-024.png')">
           <div class="dish-img-box">
             <img src="imgs/img-024.png" alt="شاورما برغر" class="crop-fix">
           </div>
           <div class="dish-body">
             <h3>شاورما برغر</h3>
-            <span class="price-tag" data-price="shawarma_burger">X</span>
           </div>
+          <span class="price-tag unavailable" data-price="shawarma_burger">X</span>
         </article>
-        <article class="dish-card">
+        <article class="dish-card" onclick="openModal('سندويشة شاورما خرطوش','تتضمن الساندويشة:\n-شاورما دجاج (60 غ)\n-مايونيز\n-مخلل مشرح\n-اضافات حسب الطلب(دبس رمان--حد)','','imgs/img-018.png')">
           <div class="dish-img-box">
-            <img src="imgs/img-018.png" alt="شاورما ساندويش" class="crop-fix sandwich-fix">
+            <img src="imgs/img-018.png" alt="سندويشة شاورما خرطوش" class="crop-fi">
           </div>
           <div class="dish-body">
-            <h3>شاورما ساندويش</h3>
-            <span class="price-tag" data-price="shawarma_sandwich">300 (100 غ)</span>
+            <h3>سندويشة شاورما خرطوش</h3>
           </div>
+          <span class="price-tag" data-price="shawarma_khartoush">60 غ</span>
         </article>
-        <article class="dish-card">
+
+        <article class="dish-card" onclick="openModal('سندويشة شاورما وسط','تتضمن الساندويشة:\n-شاورما دجاج (80 غ)\n-مايونيز\n-مخلل مشرح\n-اضافات حسب الطلب(دبس رمان--حد)','','imgs/img-018.png')">
+          <div class="dish-img-box">
+            <img src="imgs/img-018.png" alt="سندويشة شاورما وسط" class="crop-fi">
+          </div>
+          <div class="dish-body">
+            <h3>سندويشة شاورما وسط</h3>
+          </div>
+          <span class="price-tag" data-price="shawarma_medium">80 غ</span>
+        </article>
+
+        <article class="dish-card" onclick="openModal('شاورما كبيرة','تتضمن الساندويشة:\n-شاورما دجاج\n-مايونيز\n-مخلل مشرح\n-اضافات حسب الطلب(دبس رمان--حد)','300','imgs/img-018.png')">
+          <div class="dish-img-box">
+            <img src="imgs/photo_3_2026-12-09_00-10-51.jpg" alt="شاورما كبيرة" class="crop-fi">
+          </div>
+          <div class="dish-body">
+            <h3>شاورما كبيرة</h3>
+          </div>
+          <span class="price-tag" data-price="shawarma_sandwich">300 (100 غ)</span>
+        </article>
+
+        <article class="dish-card" onclick="openModal('وجبة شاورما ميني','تتضمن الوجبة:\n -خراطيش شاورما(4قطع)\n-بطاطا مقلية \n-خبز محمرة\n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل)','500','imgs/img-026.png')">
           <div class="dish-img-box">
             <img src="imgs/img-026.png" alt="شاورما ميني" class="crop-fix">
           </div>
           <div class="dish-body">
             <h3>شاورما ميني</h3>
-            <span class="price-tag" data-price="shawarma_mini">500</span>
           </div>
+          <span class="price-tag" data-price="shawarma_mini">500</span>
         </article>
-        <article class="dish-card">
+      </div>
+    </section>
+
+    <section id="seafood" class="category-block">
+      <h2 class="category-title">مأكولات بحرية</h2>
+      <div class="dishes-grid">
+        <article class="dish-card" onclick="openModal('وجبة سمك فيليه','تتضمن الوجبة:\n-3 قطع سمك فيليه(450غ)\n-بطاطا مقلية \n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل-شرائح ليمون)','900','imgs/img-008.png')">
+          <div class="dish-img-box">
+            <img src="imgs/img-008.png" alt="وجبة سمك فيليه" class="crop-fix">
+          </div>
+          <div class="dish-body">
+            <h3>وجبة سمك فيليه</h3>
+          </div>
+          <span class="price-tag" data-price="fish_fillet">900 (450 غ)</span>
+        </article>
+
+        <article class="dish-card" onclick="openModal('وجبة قريدس','تتضمن الوجبة:\n-قطع قريدس(450غ)\n-بطاطا مقلية \n-ارز مغلف\n-صلصات مختلفة(مايونيز-خردل-سبايسي-مخلل-شرائح ليمون)','900','imgs/img-006.png')">
+          <div class="dish-img-box">
+            <img src="imgs/img-006.png" alt="وجبة قريدس" class="crop-fix">
+          </div>
+          <div class="dish-body">
+            <h3>وجبة قريدس</h3>
+          </div>
+          <span class="price-tag" data-price="shrimp">1200 (450 غ)</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="sides" class="category-block">
+      <h2 class="category-title">الاضافات</h2>
+      <div class="dishes-grid">
+        <article class="dish-card" onclick="openModal('صحن بطاطا','','300','imgs/img-028.png')">
           <div class="dish-img-box">
             <img src="imgs/img-028.png" alt="صحن بطاطا" class="crop-fix">
           </div>
           <div class="dish-body">
             <h3>صحن بطاطا</h3>
-            <span class="price-tag" data-price="fries">300</span>
           </div>
+          <span class="price-tag" data-price="fries">300</span>
+        </article>
+<article class="dish-card" onclick="openModal('وجبة ارز','','140ل.س','imgs/photo_9_2026-12-09_00-10-51.jpg')">
+          <div class="dish-img-box">
+            <img src="imgs/photo_9_2026-12-09_00-10-51.jpg" alt="رز" class="crop-fix">
+          </div>
+          <div class="dish-body">
+            <h3>وجبة ارز</h3>
+          </div>
+          <span class="price-tag" data-price="rice">140</span>
+        </article>
+
+        <article class="dish-card" onclick="openModal('علب صلصات','مختلف انواع الصلصات(مايونيز-خردل-سبايسي)','50ل.س','imgs/photo_5_2026-12-09_00-10-51.jpg')">
+          <div class="dish-img-box">
+            <img src="imgs/photo_5_2026-12-09_00-10-51.jpg" alt="صلصات" class="crop-fix">
+          </div>
+          <div class="dish-body">
+            <h3>علب صلصات</h3>
+          </div>
+          <span class="price-tag" data-price="sauces">50</span>
         </article>
       </div>
     </section>
-    <footer class="contact-footer">
-  <h3>تواصلوا معنا</h3>
-<div class="branches-info">
-  <p>حمص - شارع الحمرا - مول Big 5_2</p>
-   </div>
-  <div class="contact-links">
-    <a class="phone-link" href="tel:0967798494">توصيل: 0967798494</a>
-    <a class="phone-link" href="tel:0936406134">تواصي: 0936406134</a>
-  </div>
-  <div class="branches-info">
-    <p>دمشق - الميدان - مول Big 5</p>
-  </div>
-  <h3>تابعوا اجدد عروضنا</h3>
-  <div class="contact-links">
- <a
-      class="phone-link"
-      href="https://www.instagram.com/jdo.aboemad?knvt=c3VrdHc1ejFmcHBn"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      إنستغرام جدو أبو عماد
-    </a>
-  </div>
-  <p class="copy">Jdo_Abo_Emad © 2026</p>
-</footer>
+
+    <section id="drinks" class="category-block">
+      <h2 class="category-title">المشروبات</h2>
+      <div class="dishes-grid">
+        <article class="dish-card" onclick="openModal('كوكاكولا','','100ل.س','imgs/photo_8_2026-12-09_00-10-51.jpg')">
+          <div class="dish-img-box">
+            <img src="imgs/photo_8_2026-12-09_00-10-51.jpg" alt="كوكاكولا" class="crop-fix">
+          </div>
+          <div class="dish-body">
+            <h3>كوكاكولا</h3>
+          </div>
+          <span class="price-tag" data-price="cola">100</span>
+        </article>
+
+        <article class="dish-card" onclick="openModal('سبرايت','','100ل.س','imgs/photo_4_2026-12-09_00-10-51.jpg')">
+          <div class="dish-img-box">
+            <img src="imgs/photo_4_2026-12-09_00-10-51.jpg" alt="سبرايت" class="crop-fix">
+          </div>
+          <div class="dish-body">
+            <h3>سبرايت</h3>
+          </div>
+          <span class="price-tag" data-price="sprite">100</span>
+        </article>
+
+        <article class="dish-card" onclick="openModal('لبن عيران','','50ل.س','imgs/photo_7_2026-12-09_00-10-51.jpg')">
+          <div class="dish-img-box">
+            <img src="imgs/photo_7_2026-12-09_00-10-51.jpg" alt="لبن عيران" class="crop-fix">
+          </div>
+          <div class="dish-body">
+            <h3>لبن عيران</h3>
+          </div>
+          <span class="price-tag" data-price="ayran">50</span>
+        </article>
+      </div>
+    </section>
   </main>
+
+  <footer class="contact-footer container">
+    <h3>تواصلوا معنا</h3>
+    <div class="branches-info">
+      <p>حمص - شارع الحمرا - مول Big 5_2</p>
+    </div>
+    <div class="contact-links">
+      <a class="phone-link" href="tel:0967798494">توصيل: 0967798494</a>
+      <a class="phone-link" href="tel:0936406134">تواصي: 0936406134</a>
+    </div>
+    <div class="branches-info">
+      <p>دمشق - الميدان - مول Big 5</p>
+    </div>
+    <h3>تابعوا اجدد عروضنا</h3>
+    <div class="contact-links">
+      <a
+        class="phone-link"
+        href="https://www.instagram.com/jdo.aboemad?knvt=c3VrdHc1ejFmcHBn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        إنستغرام جدو أبو عماد
+      </a>
+    </div>
+    <p class="copy">Jdo_Abo_Emad © 2026</p>
+  </footer>
+
   <script src="script/prices.js"></script>
+
+  <div class="modal-overlay" id="foodModal" onclick="if(event.target.id==='foodModal') closeModal()">
+    <div class="modal-box">
+      <button class="close-btn" onclick="closeModal()">×</button>
+      <img src="" class="modal-image" id="foodImage" alt="">
+      <div class="modal-content">
+        <h2 id="foodName"></h2>
+        <p id="foodDescription"></p>
+        <h3 id="foodPrice"></h3>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
