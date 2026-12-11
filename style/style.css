@@ -17,10 +17,10 @@ body {
   background-size: cover, cover;
   background-position: center center, center center;
   background-repeat: no-repeat, no-repeat;
-  background-attachment: fixed, fixed;
+  background-attachment: scroll, scroll;
   color: #ffffff;
   min-height: 100vh;
-  overflow-x: hidden;
+  overflow-x: clip;
   padding-bottom: 48px;
 }
 
