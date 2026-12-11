@@ -93,7 +93,4 @@ window.addEventListener("scroll", () => {
     isScrolling = false;
   });
 }, { passive: true });
-    isScrolling = false;
-  });
-}, { passive: true });
-
+   
