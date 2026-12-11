@@ -44,12 +44,29 @@ function closeModal() {
   document.getElementById("foodModal").classList.remove("active");
 }
 
-// 3. تحديث القسم النشط في الشريط العلوي بدون أي تمرير قسري يعلّق الصفحة
+// 3. تحديث القسم النشط وتمرير الشريط الأفقي فوراً على الموبايل بدون تعليق
 const sections = document.querySelectorAll(".category-block");
 const navLinks = document.querySelectorAll(".nav-pill");
+const navContainer = document.querySelector(".nav-scroll-container");
 
 let isScrolling = false;
 let lastActiveId = "";
+
+function centerNavLink(link) {
+  if (!navContainer || !link) return;
+  const containerRect = navContainer.getBoundingClientRect();
+  const linkRect = link.getBoundingClientRect();
+
+  const linkCenterInContainer =
+    linkRect.left - containerRect.left + navContainer.scrollLeft + linkRect.width / 2;
+
+  const targetScrollLeft = linkCenterInContainer - containerRect.width / 2;
+
+  navContainer.scrollTo({
+    left: targetScrollLeft,
+    behavior: "auto",
+  });
+}
 
 window.addEventListener("scroll", () => {
   if (isScrolling) return;
@@ -74,6 +91,9 @@ window.addEventListener("scroll", () => {
       navLinks.forEach((link) => {
         const isMatch = link.getAttribute("href") === `#${current}`;
         link.classList.toggle("active", isMatch);
+        if (isMatch) {
+          centerNavLink(link);
+        }
       });
     }
 
