@@ -35,6 +35,18 @@ body {
   overflow: hidden;
 }
 
+.bg-fixed-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  transform: translateZ(0);
+  will-change: transform;
+  background:
+    radial-gradient(circle at top, rgba(114, 30, 36, 0.58), rgba(72, 16, 20, 0.78) 82%),
+    url('../imgs/bg-menu.jpg') center center / cover no-repeat;
+}
+
 .doodle-item {
   position: fixed;
   width: 135px;
