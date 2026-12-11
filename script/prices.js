@@ -44,13 +44,14 @@ function closeModal() {
   document.getElementById("foodModal").classList.remove("active");
 }
 
-// 3. تحديث القسم النشط وتمرير الشريط الأفقي فوراً على الموبايل بدون تعليق
+// 3. تحديث القسم النشط فوراً وتحريك الشريط الأفقي بعد هدوء التمرير لتجنب التعليق
 const sections = document.querySelectorAll(".category-block");
 const navLinks = document.querySelectorAll(".nav-pill");
 const navContainer = document.querySelector(".nav-scroll-container");
 
 let isScrolling = false;
 let lastActiveId = "";
+let navScrollTimer = null;
 
 function centerNavLink(link) {
   if (!navContainer || !link) return;
@@ -60,12 +61,7 @@ function centerNavLink(link) {
   const linkCenterInContainer =
     linkRect.left - containerRect.left + navContainer.scrollLeft + linkRect.width / 2;
 
-  const targetScrollLeft = linkCenterInContainer - containerRect.width / 2;
-
-  navContainer.scrollTo({
-    left: targetScrollLeft,
-    behavior: "auto",
-  });
+  navContainer.scrollLeft = linkCenterInContainer - containerRect.width / 2;
 }
 
 window.addEventListener("scroll", () => {
@@ -87,14 +83,22 @@ window.addEventListener("scroll", () => {
 
     if (current && current !== lastActiveId) {
       lastActiveId = current;
+      let activeLink = null;
 
       navLinks.forEach((link) => {
         const isMatch = link.getAttribute("href") === `#${current}`;
         link.classList.toggle("active", isMatch);
         if (isMatch) {
-          centerNavLink(link);
+          activeLink = link;
         }
       });
+
+      if (activeLink) {
+        clearTimeout(navScrollTimer);
+        navScrollTimer = setTimeout(() => {
+          centerNavLink(activeLink);
+        }, 120);
+      }
     }
 
     isScrolling = false;
