@@ -77,7 +77,7 @@ window.addEventListener("scroll", () => {
 
         if (isMatch) {
           link.scrollIntoView({
-            behavior: "smooth",
+            behavior: "auto",
             block: "nearest",
             inline: "center",
           });
