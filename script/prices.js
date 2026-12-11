@@ -44,11 +44,13 @@ function closeModal() {
   document.getElementById("foodModal").classList.remove("active");
 }
 
-// 3. تحديث القسم النشط في الشريط العلوي بسلاسة أثناء التمرير
+// 3. تحديث القسم النشط في الشريط العلوي وتحريك الشريط أفقياً على الموبايل عند تغير القسم
 const sections = document.querySelectorAll(".category-block");
 const navLinks = document.querySelectorAll(".nav-pill");
+const navContainer = document.querySelector(".nav-scroll-container");
 
 let isScrolling = false;
+let lastActiveId = "";
 
 window.addEventListener("scroll", () => {
   if (isScrolling) return;
@@ -62,11 +64,35 @@ window.addEventListener("scroll", () => {
       }
     });
 
-    navLinks.forEach((link) => {
-      const isMatch = current && link.getAttribute("href").includes(current);
-      link.classList.toggle("active", Boolean(isMatch));
-    });
+    if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 40) {
+      const lastSection = sections[sections.length - 1];
+      if (lastSection) current = lastSection.getAttribute("id");
+    }
 
+    if (current && current !== lastActiveId) {
+      lastActiveId = current;
+
+      navLinks.forEach((link) => {
+        const isMatch = link.getAttribute("href") === #${current};
+        link.classList.toggle("active", isMatch);
+
+        if (isMatch && navContainer) {
+          const scrollTarget =
+            link.offsetLeft -
+            navContainer.offsetWidth / 2 +
+            link.offsetWidth / 2;
+
+          navContainer.scrollTo({
+            left: scrollTarget,
+            behavior: "smooth",
+          });
+        }
+      });
+    }
+
+    isScrolling = false;
+  });
+}, { passive: true });
     isScrolling = false;
   });
 }, { passive: true });
