@@ -140,6 +140,8 @@ body {
   padding: 0 16px;
   overflow-x: auto;
   scrollbar-width: none;
+  touch-action: pan-x;
+  -webkit-overflow-scrolling: touch ;
 }
 
 .nav-scroll-container::-webkit-scrollbar {
