@@ -44,10 +44,9 @@ function closeModal() {
   document.getElementById("foodModal").classList.remove("active");
 }
 
-// 3. تحديث القسم النشط في الشريط العلوي وتحريك الشريط أفقياً على الموبايل عند تغير القسم
+// 3. تحديث القسم النشط وتمرير الشريط الأفقي على الموبايل مرة واحدة عند تغير القسم فقط
 const sections = document.querySelectorAll(".category-block");
 const navLinks = document.querySelectorAll(".nav-pill");
-const navContainer = document.querySelector(".nav-scroll-container");
 
 let isScrolling = false;
 let lastActiveId = "";
@@ -73,18 +72,14 @@ window.addEventListener("scroll", () => {
       lastActiveId = current;
 
       navLinks.forEach((link) => {
-        const isMatch = link.getAttribute("href") === #${current};
+        const isMatch = link.getAttribute("href") === `#${current}`;
         link.classList.toggle("active", isMatch);
 
-        if (isMatch && navContainer) {
-          const scrollTarget =
-            link.offsetLeft -
-            navContainer.offsetWidth / 2 +
-            link.offsetWidth / 2;
-
-          navContainer.scrollTo({
-            left: scrollTarget,
+        if (isMatch) {
+          link.scrollIntoView({
             behavior: "smooth",
+            block: "nearest",
+            inline: "center",
           });
         }
       });
@@ -93,4 +88,4 @@ window.addEventListener("scroll", () => {
     isScrolling = false;
   });
 }, { passive: true });
-   
+
